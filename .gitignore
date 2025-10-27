@@ -1,0 +1,50 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Virtual Environment ===
+venv/
+venv310/
+ENV/
+env/
+.venv/
+
+# === PyInstaller Build Artifacts ===
+build/
+dist/
+*.spec
+*.exe
+
+# === Logs & Cache ===
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+
+# === OS files ===
+Thumbs.db
+Desktop.ini
+
+# === Environment Variables ===
+.env
+.env.local
+.env.*.local
+
+# === Model / Data Files ===
+*.pt
+*.h5
+*.pkl
+*.pickle
+*.csv
+*.json
+
+# === Misc ===
+*.bak
+*.old
+*.orig
